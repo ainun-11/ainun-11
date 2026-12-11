@@ -39,11 +39,11 @@
 
 ### About me
 
-I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she can. 
+I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she can. <p align="right">
+                                                                                                                          <img src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
+                                                                                                                      </p>
 
-<p align="right">
-  <img src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
-</p>
+
 
 These days, my interests lean towards human-centered privacy and security, social computing and understanding the somewhat complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car. You'll find a mix of full-stack applications, experimental stuff, collaborative projects, and unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though, and most of my machine learning work lives over on Kaggle. For now, I'm 1000x focused on research but I still tweak around whenever curiosity (or an exceptionally silly idea) gets the better of me.
 
