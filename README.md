@@ -38,17 +38,13 @@
 
 ### About me
 
-<img align="right" src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
-
 I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she can.
 
-These days, my interests lean towards HCI, human-centered privacy and security, and understanding the rather complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car.
+<p align="left">
+  <img src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
+</p>
 
-You'll find a mix of full-stack applications, experimental prototypes, collaborative projects, and the occasional unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation.
-
-Some of my older projects could use a little polishing, and most of my machine learning work lives over on Kaggle.
-
-For now, I'm focused on research and pursuing my graduate research, but I still build whenever curiosity (or an exceptionally silly idea) gets the better of me.
+These days, my interests lean towards HCI, human-centered privacy and security, and understanding the rather complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car. You'll find a mix of full-stack applications, experimental prototypes, collaborative projects, and unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though, and most of my machine learning work lives over on Kaggle. For now, I'm focused on research, but I still build whenever curiosity (or an exceptionally silly idea) gets the better of me.
 
 <br clear="all" />
 
@@ -94,7 +90,6 @@ For now, I'm focused on research and pursuing my graduate research, but I still 
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-b4d1d3?logo=scikitlearn&logoColor=0b3a3a)](https://scikit-learn.org/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-d2c296?logo=opencv&logoColor=2b2b2b)](https://opencv.org/)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-e0ded4?logo=huggingface&logoColor=FFB000)](https://huggingface.co/)
-[![LangChain](https://img.shields.io/badge/LangChain-ab8b8e?logo=chainlink&logoColor=ffffff)](https://www.langchain.com/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-8690a2?logo=jupyter&logoColor=ffffff)](https://jupyter.org/)
 
 <!-- Bubbles divider -->
