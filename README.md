@@ -38,11 +38,12 @@
 
 ### About me
 
-I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she can.
-
-<p align="left">
-  <img src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
+<p>
+  I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she can.
+  <img align="right" src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
 </p>
+
+<p>
 
 These days, my interests lean towards HCI, human-centered privacy and security, and understanding the rather complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car. You'll find a mix of full-stack applications, experimental prototypes, collaborative projects, and unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though, and most of my machine learning work lives over on Kaggle. For now, I'm focused on research, but I still build whenever curiosity (or an exceptionally silly idea) gets the better of me.
 
