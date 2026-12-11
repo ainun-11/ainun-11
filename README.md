@@ -1,3 +1,4 @@
+
 <!-- =========================================================
      Atika Hossain Ainun — Profile README
      Palette: ab8b8e, 8690a2, d2c296, b4d1d3, e0ded4
@@ -8,11 +9,9 @@
   <img src="./assets/banner.svg" alt="Atika Hossain Ainun banner" width="120%" height="200">
 </p>
 
-
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=30&duration=2000&pause=1200&color=D2C296&center=true&vCenter=true&width=1000&height=70&lines=Hi%2C+I'm+Atika+^_^;How+are+you+doing+today%3F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=30&duration=2000&pause=1200&color=D2C296&center=true&vCenter=true&width=1000&height=70&lines=Hi%2C+I'm+Atika+%5E_%5E;How+are+you+doing+today%3F)](https://git.io/typing-svg)
 
 </div>
 
@@ -39,7 +38,19 @@
 
 ### About me
 
-I build practical, end-to-end web products and small tools that feel reliable and easy to pick up. I’m comfortable owning a feature from problem definition to release, including the boring parts like edge cases, empty states, and deployment checklists. My goals: fast feedback loops, clear communication, and fewer surprises in production.
+<img align="right" src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
+
+I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she can.
+
+These days, my interests lean towards HCI, human-centered privacy and security, and understanding the rather complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car.
+
+You'll find a mix of full-stack applications, experimental prototypes, collaborative projects, and the occasional unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation.
+
+Some of my older projects could use a little polishing, and most of my machine learning work lives over on Kaggle.
+
+For now, I'm focused on research and pursuing my graduate research, but I still build whenever curiosity (or an exceptionally silly idea) gets the better of me.
+
+<br clear="all" />
 
 <!-- Petal divider -->
 <div align="center">
@@ -54,8 +65,6 @@ I build practical, end-to-end web products and small tools that feel reliable an
     </g>
   </svg>
 </div>
-
-
 
 ### Tech I use
 
@@ -107,8 +116,6 @@ I build practical, end-to-end web products and small tools that feel reliable an
   </svg>
 </div>
 
-
-
 ### Recent projects
 
 - **Yummunity Blog** : full-stack food platform  
@@ -124,8 +131,6 @@ I build practical, end-to-end web products and small tools that feel reliable an
 - **TravelStay Bangladesh** : Flutter travel/stay UI  
   *Dart (Flutter) with Android/iOS scaffolding*  
   [`/travelstay-bangladesh`](https://github.com/ainun-11/travelstay-bangladesh)
-
-
 
 <!-- Petal divider -->
 <div align="center">
