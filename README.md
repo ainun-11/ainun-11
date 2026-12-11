@@ -44,7 +44,7 @@ Mostly driven by research, occasionally building things just because she can. <i
 
 
 
-These days, my interests lean towards human-centered privacy and security, social computing and understanding the somewhat complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car. You'll find a mix of full-stack applications, unfinished repos, collaborative projects, and unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though, and most of my machine learning work lives over on Kaggle. For now, I'm 1000x focused on research but I still tweak around whenever curiosity (or an exceptionally silly idea) gets the better of me.
+My interests lean towards human-centered privacy and security, social computing and understanding the somewhat complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car. You'll find a mix of full-stack applications, unfinished repos, collaborative projects, and unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though, and most of my machine learning work lives over on Kaggle.
 
 
 <!-- Petal divider -->
