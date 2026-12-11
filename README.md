@@ -44,7 +44,7 @@ Mostly driven by research, occasionally building things just because she can. <i
 
 
 
-You'll find a mix of full-stack applications, unfinished repos, collaborative projects, and unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though, and most of my machine learning work lives over on Kaggle.
+I build practical, end-to-end web products and small tools that feel reliable and easy to pick up. I’m comfortable owning a feature from problem definition to release, including the boring parts. Here you'll find a mix of full-stack applications, unfinished repos, collaborative projects, and unnecessary solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though.
 
 
 <!-- Petal divider -->
