@@ -39,9 +39,9 @@
 
 
 <p>
-I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she&nbsp;can.&nbsp;<img src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" align="middle" alt="Cool Barbie" />
+I'm a CS graduate, an aspiring researcher, and someone who enjoys building things<br>
+just because she can. <img src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" align="middle" alt="Cool Barbie" />
 </p>
-
 
 
 
