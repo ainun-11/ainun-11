@@ -41,7 +41,7 @@
 
 I'm a Computer Science graduate, an aspiring researcher, and someone who enjoys building things just because she can. 
 
-<p align="left">
+<p align="right">
   <img src="./assets/cool-barbie-barbie-with-glasses.gif" width="140" alt="Cool Barbie" />
 </p>
 
