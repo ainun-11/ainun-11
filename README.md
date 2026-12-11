@@ -44,10 +44,22 @@
 </p>
 
 <p>
+  These days, my interests lean towards HCI, human-centered privacy and security, and understanding the rather complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car.
+</p>
 
-These days, my interests lean towards HCI, human-centered privacy and security, and understanding the rather complicated relationship between humans and technology. While research has taken the front seat, development hasn't quite left the car. You'll find a mix of full-stack applications, experimental prototypes, collaborative projects, and unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation. Some of my older projects could use a little polishing though, and most of my machine learning work lives over on Kaggle. For now, I'm focused on research, but I still build whenever curiosity (or an exceptionally silly idea) gets the better of me.
+<p>
+  You'll find a mix of full-stack applications, experimental prototypes, collaborative projects, and the occasional unnecessarily elaborate solutions to very ordinary problems, like turning a birthday wish into a constellation.
+</p>
 
-<br clear="all" />
+<p>
+  Some of my older projects could use a little polishing, and most of my machine learning work lives over on Kaggle.
+</p>
+
+<p>
+  For now, I'm focused on research and pursuing my graduate research, but I still build whenever curiosity (or an exceptionally silly idea) gets the better of me.
+</p>
+
+<br clear="right" />
 
 <!-- Petal divider -->
 <div align="center">
