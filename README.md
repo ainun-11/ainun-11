@@ -112,9 +112,9 @@ I build practical, end-to-end web products and small tools that feel reliable an
 
 ### Recent projects
 
-- **Yummunity Blog** : full-stack food platform  
-  *Next.js, React Query, SCSS/Bulma · Nest.js, Prisma, PostgreSQL*  
-  Browse recipes and share your own; clean UI + typed backend and ORM.  
+- **Yummunity Blog** : full-stack recipe discovery and smart grocery planning platform  
+  *Next.js 16, React 19, TypeScript, Tailwind CSS 4, NestJS 11, Prisma 6, PostgreSQL*  
+  Features nearly 800 recipes with serving-based ingredient scaling, brand and price comparisons, customizable grocery baskets, pantry tracking, multi-recipe ingredient consolidation, and recommendations to minimize food waste.  
   [`/Yummunity-blog`](https://github.com/ainun-11/Yummunity-blog)
 
 - **Scribbler-Realtime** : tiny realtime event relay  
